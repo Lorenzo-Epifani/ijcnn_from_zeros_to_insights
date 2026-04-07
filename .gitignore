@@ -1,0 +1,14 @@
+**/__pycache__
+**/lightning_logs/
+refactor.py
+env
+*.csv*
+*.png*
+*.log*
+.vscode
+datasets
+*.json
+our_setup/*
+!our_setup/hyperparameters.json
+survey_replicate/*
+!survey_replicate/hyperparameters.json

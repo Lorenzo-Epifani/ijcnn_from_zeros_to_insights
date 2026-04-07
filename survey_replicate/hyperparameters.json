@@ -1,0 +1,48 @@
+{
+    "dual_mlp":{
+        "m5": {
+            "epochs": 800,
+            "input_len": 36,
+            "output_len": 28,
+            "mixing": 0,
+            "mlplayers": [
+                36,
+                18,
+                8
+            ],
+            "patience": 3
+        },
+        "parts":{
+            "epochs":8000,
+            "input_len":18,
+            "output_len":9,
+            "mixing": 0,
+            "mlplayers": [
+                9,
+                7,
+                3
+            ],
+            "patience": 3
+        }
+    },
+    "croston":{
+        "m5":{},
+        "parts":{}
+    },
+    "croston_sba":{
+        "m5":{},
+        "parts":{}
+    },
+    "npts":{
+        "m5":{
+            "context_length":750
+        },
+        "parts":{
+            "context_length":41
+        }
+    },
+    "deepar":{
+        "m5":{},
+        "parts":{}
+    }
+}

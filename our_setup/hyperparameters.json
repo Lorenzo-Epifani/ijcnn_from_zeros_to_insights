@@ -1,0 +1,106 @@
+{
+    "dual_transf": {
+        "m5_paper": {
+            "input_len": 64,
+            "output_len": 1,
+            "epochs": 200,
+            "feat_mixing": 4,
+            "mixing": 8
+        },
+        "peakweather_paper": {
+            "input_len": 64,
+            "output_len": 1,
+            "epochs": 200,
+            "feat_mixing": 4,
+            "mixing": 8
+        }
+    },
+    "dual_lstm": {
+        "m5_paper": {
+            "input_len": 64,
+            "output_len": 1,
+            "epochs": 200,
+            "feat_mixing": 8,
+            "mixing": 0
+        },
+        "peakweather_paper": {
+            "input_len": 64,
+            "output_len": 1,
+            "epochs": 200,
+            "feat_mixing": 8,
+            "mixing": 0
+        }
+    },
+    "npts": {
+        "m5_paper": {
+            "context_length": 128
+        }
+    },
+    "croston_sba": {
+        "m5_paper": {
+            "output_len": null
+        },
+        "peakweather_paper": {
+            "output_len": null
+        }
+    },
+    "croston": {
+        "m5_paper": {
+            "output_len": null
+        },
+        "peakweather_paper": {
+            "output_len": null
+        }
+    },
+    "tirex": {
+        "m5_paper": {
+            "input_len": 128,
+            "output_len": 1
+        },
+        "peakweather_paper": {
+            "input_len": 128,
+            "output_len": 1
+        }
+    },
+    "xgboost": {
+        "m5_paper": {
+            "input_len": 128,
+            "output_len": 1
+        },
+        "peakweather_paper": {
+            "input_len": 128,
+            "output_len": 1
+        }
+    },
+     "dual_mlp": {
+        "m5_paper": {
+            "epochs": 200,
+            "input_len": 24,
+            "mixing": 0,
+            "mlplayers": [
+                48,
+                32,
+                16,
+                8,
+                8
+            ],
+            "output_len": 1,
+            "patience": 2
+        },
+        "peakweather_paper": {
+            "epochs": 200,
+            "input_len": 24,
+            "mixing": 0,
+            "mlplayers": [
+                48,
+                32,
+                16,
+                8,
+                8
+            ],
+            "output_len": 1,
+            "patience": 2
+        }
+    }
+
+}
